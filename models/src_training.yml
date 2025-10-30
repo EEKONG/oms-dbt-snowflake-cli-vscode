@@ -1,0 +1,20 @@
+version: 2
+
+sources:
+  - name: training
+    description: The primary source training data
+    database: MY_DBT_PROJECT
+    schema: TRAINING
+
+    tables:
+      - name: us
+        description: sales total in us
+        identifier: sales_us
+
+      - name: uk
+        description: sales total in uk
+        identifier: sales_uk
+      
+      - name: india
+        description: sales total in india
+        identifier: sales_india

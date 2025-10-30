@@ -1,0 +1,14 @@
+{
+    "cSpell.ignoreWords": [
+        "Enter"
+    ],
+    "cSpell.words": [
+        "customerrevenue",
+        "dataent"
+    ],
+    "dbt.enableNewLineagePanel": true,
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python-envs.pythonProjects": [],
+    "dbt.dbtPath": "C:\\Users\\User\\dbt_workspace\\dbt_venv\\Scripts\\dbt.exe",
+    "editor.formatOnSave": false
+}

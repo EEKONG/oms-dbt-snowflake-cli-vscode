@@ -1,0 +1,10 @@
+SELECT
+    ORDERID,
+    ORDERITEMID,
+    PRODUCTID,
+    QUANTITY,
+    UNITPRICE,
+    QUANTITY * UNITPRICE AS TOTAL_PRICE,
+    UPDATED_AT
+FROM
+    {{ source('landing', 'ordritms') }}
